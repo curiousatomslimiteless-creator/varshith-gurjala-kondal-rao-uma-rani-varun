@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Varshith | Class Topper · Gamer · Athlete · Dancer | Kortla Gudem</title>
+    <!-- Google Font & Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background: linear-gradient(145deg, #fef9e6 0%, #fff3e0 100%);
+            color: #2e241f;
+            scroll-behavior: smooth;
+            line-height: 1.4;
+        }
+
+        /* colorful container */
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 1.5rem 2rem;
+        }
+
+        /* header */
+        .hero {
+            background: linear-gradient(135deg, #F9A826, #F7D44A);
+            border-radius: 3rem 3rem 3rem 1rem;
+            padding: 2rem 2rem;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 20px 30px -12px rgba(0,0,0,0.2);
+            text-align: center;
+            transition: all 0.3s;
+            border: 3px solid #fff9e8;
+        }
+
+        .hero h1 {
+            font-size: 3.2rem;
+            font-weight: 800;
+            background: #fff3db;
+            display: inline-block;
+            padding: 0.3rem 1.5rem;
+            border-radius: 60px;
+            box-shadow: 0 8px 0 #b4650d;
+            color: #a5510f;
+            letter-spacing: 1px;
+        }
+
+        .hero .tagline {
+            font-size: 1.4rem;
+            font-weight: 700;
+            background: #ffffffd9;
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.4rem 1.8rem;
+            border-radius: 40px;
+            backdrop-filter: blur(2px);
+            color: #c26b1a;
+        }
+
+        .badge-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.2rem;
+            margin: 1.5rem 0 0.5rem;
+        }
+
+        .badge {
+            background: white;
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            color: #b4510b;
+        }
+
+        .badge i {
+            margin-right: 8px;
+            color: #f0a500;
+        }
+
+        /* section styling */
+        .section-title {
+            font-size: 2.2rem;
+            font-weight: 800;
+            margin: 2rem 0 1rem 0;
+            padding-left: 1rem;
+            border-left: 12px solid #F9A826;
+            color: #2b2b2b;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.8rem;
+            margin: 1.5rem 0;
+        }
+
+        .card {
+            background: white;
+            border-radius: 2rem;
+            padding: 1.5rem;
+            box-shadow: 0 12px 22px rgba(0, 0, 0, 0.08);
+            transition: transform 0.2s ease, box-shadow 0.2s;
+            border: 1px solid #ffd89c;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 22px 30px rgba(0, 0, 0, 0.12);
+            background: #fffef7;
+        }
+
+        .card-icon {
+            font-size: 2.6rem;
+            background: #fff1e0;
+            width: 65px;
+            height: 65px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 30px;
+            margin-bottom: 1rem;
+            color: #e68a2e;
+        }
+
+        .card h3 {
+            font-size: 1.7rem;
+            margin-bottom: 0.7rem;
+            font-weight: 800;
+        }
+
+        .card p {
+            color: #4d3a2c;
+            font-weight: 500;
+        }
+
+        .highlight-blue {
+            background: #eef7ff;
+            border-left: 8px solid #56b3e6;
+        }
+
+        .temple-card {
+            background: linear-gradient(120deg, #fff2e0, #ffe6ce);
+        }
+
+        .flex-2col {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin: 1.5rem 0;
+        }
+        .flex-2col > div {
+            flex: 1;
+            min-width: 240px;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            background: #faeecb;
+            padding: 1.5rem;
+            border-radius: 2rem;
+            margin: 1.8rem 0;
+        }
+
+        .stat-item {
+            text-align: center;
+            font-weight: 800;
+        }
+
+        .stat-number {
+            font-size: 2.3rem;
+            font-weight: 800;
+            color: #d97218;
+        }
+
+        footer {
+            background: #2c241a;
+            color: #fbeccd;
+            border-radius: 2rem 2rem 1rem 1rem;
+            padding: 1.5rem;
+            margin-top: 3rem;
+            text-align: center;
+            font-weight: 500;
+        }
+
+        .rain-effect {
+            background: #d9eef5;
+            background-image: radial-gradient(circle at 10% 30%, rgba(255,255,245,0.6) 2%, transparent 2.5%);
+            background-size: 28px 28px;
+        }
+
+        .btn-emoji {
+            background: none;
+            border: none;
+            font-size: 1.2rem;
+        }
+
+        @media (max-width: 700px) {
+            .container { padding: 1rem; }
+            .hero h1 { font-size: 2.2rem; }
+            .section-title { font-size: 1.8rem; }
+            .card h3 { font-size: 1.4rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Hero Section: Varshith introduces himself -->
+    <div class="hero">
+        <h1>🏆 Varshith's World 🎮</h1>
+        <div class="tagline">
+            ⭐ 6th CLASS TOPPER | GAMER TOPPER | DANCER ⭐
+        </div>
+        <div class="badge-row">
+            <span class="badge"><i class="fas fa-trophy"></i> Class Topper (6th)</span>
+            <span class="badge"><i class="fas fa-gamepad"></i> Gamer Topper</span>
+            <span class="badge"><i class="fas fa-music"></i> Super Dancer</span>
+            <span class="badge"><i class="fas fa-tree"></i> Kortla Gudem</span>
+        </div>
+        <p style="margin-top: 1rem; font-weight: 600; background: rgba(255,245,200,0.8); display: inline-block; padding: 0.4rem 1.5rem; border-radius: 3rem;">
+            <i class="fas fa-map-marker-alt"></i> 📍 Model Village · Hanuman Temple · Sugar Factory · Rain Beauty
+        </p>
+    </div>
+
+    <!-- About Section: class topper + gamer + dancer -->
+    <div class="flex-2col">
+        <div class="card highlight-blue">
+            <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
+            <h3>📚 Star Student</h3>
+            <p><strong>Varshith, class 6th topper!</strong> Always stands first in exams, loves maths & science. Teachers call him "brilliant star". Also <strong>Gamer Topper 👾</strong> — unbeatable in village gaming tournaments and class quiz-gaming combos.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon"><i class="fas fa-dharmachakra"></i></div>
+            <h3>💃 Dancer Varshith</h3>
+            <p>✨ Varshith is an amazing dancer! Performs traditional & freestyle at <strong>Hanuman Temple festivals</strong> and school events. His moves bring joy to everyone in Kortla Gudem. Dance power + topper energy!</p>
+        </div>
+    </div>
+
+    <!-- GAMES section: kho kho, cricket, volleyball, kabaddi (kabbit) -->
+    <div class="section-title">
+        <i class="fas fa-futbol" style="color:#e67e22;"></i> 
+        <span>⚡ My Favourite Games ⚡</span>
+    </div>
+    <div class="card-grid">
+        <div class="card">
+            <div class="card-icon"><i class="fas fa-running"></i></div>
+            <h3>🏃‍♂️ Kho Kho</h3>
+            <p>Fast tag & chasing! I'm the captain of school Kho Kho team. Agile and strategic — I love the thrill of chasing opponents!</p>
+        </div>
+        <div class="card">
+            <div class="card-icon"><i class="fas fa-baseball-ball"></i></div>
+            <h3>🏏 Cricket</h3>
+            <p>Sixer hitter! I open batting for my village junior team. Cricket is my passion – from gully matches to school tournaments.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon"><i class="fas fa-volleyball-ball"></i></div>
+            <h3>🏐 Volleyball</h3>
+            <p>Jump, spike, serve! Volleyball builds teamwork. I play as a setter and spiker, always bringing energy to the court.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon"><i class="fas fa-fist-raised"></i></div>
+            <h3>🤼 Kabaddi (Kabbit)</h3>
+            <p>Super exciting traditional sport! I love the raid & defense. "Kabaddi Kabaddi" — strong stamina & fearless spirit.</p>
+        </div>
+    </div>
+
+    <!-- Achievements: Topper + Gamer Topper + certificates -->
+    <div class="section-title">
+        <i class="fas fa-medal"></i>
+        <span>🏅 Achievements : Topper ✨ Gamer Topper 🎮</span>
+    </div>
+    <div class="stats">
+        <div class="stat-item"><div class="stat-number">🥇 1st Rank</div><div>Class 6th (All subjects)</div></div>
+        <div class="stat-item"><div class="stat-number">🎮🏆</div><div>Gamer Topper - Online & offline tournaments </div></div>
+        <div class="stat-item"><div class="stat-number">💃🕺</div><div>Best Dancer Award - School Annual Day</div></div>
+        <div class="stat-item"><div class="stat-number">🏅⚡</div><div>Sports All-rounder (Kho Kho, Cricket, Volleyball, Kabaddi)</div></div>
+    </div>
+    <div class="card" style="background:#ffe3b5; text-align:center; font-weight:bold;">
+        <p><i class="fas fa-crown"></i> "Varshith is the gaming champion of our class + academic topper – double dhamaka!" <i class="fas fa-crown"></i></p>
+    </div>
+
+    <!-- Village + Hanuman Temple + Sugar factory + rainfull beauty -->
+    <div class="section-title">
+        <i class="fas fa-home"></i>
+        <span>🏡 My Beautiful Village: Kortla Gudem 🌾</span>
+    </div>
+    <div class="flex-2col">
+        <div class="card temple-card">
+            <div class="card-icon"><i class="fas fa-place-of-worship"></i></div>
+            <h3>🛕 Hanuman Temple (Model Village Temple)</h3>
+            <p><strong>Kortla Gudem</strong> is a <strong>model village</strong> known for its divine <strong>Hanuman Temple</strong> (hunaman temple). Every Tuesday & Saturday, the temple glows with prayers, bhajans, and cultural events. Varshith dances here during festivals! The temple brings peace and unity to all villagers. Jai Hanuman! 🙏</p>
+        </div>
+        <div class="card rain-effect">
+            <div class="card-icon"><i class="fas fa-cloud-rain"></i></div>
+            <h3>🌧️ Rainfull Beauty ☔</h3>
+            <p><strong>"Rain full in buftfull"</strong> — Kortla Gudem looks like a green paradise when monsoon arrives! Heavy showers transform the fields into lush carpets, ponds overflow, and the whole village sparkles. The rain brings <strong>beautiful scenery, fresh air</strong> and makes the sugar cane crops grow sweet and tall. So much joy! 🌈⛈️</p>
+        </div>
+    </div>
+    <div class="flex-2col">
+        <div class="card">
+            <div class="card-icon"><i class="fas fa-industry"></i></div>
+            <h3>🍬 Sugar Factory (Suger Fatri)</h3>
+            <p>Our village is proud of the nearby <strong>Sugar Factory</strong>! It produces delicious sweet sugar from sugarcane. The factory provides jobs for many families and the sweet aroma fills the air. Varshith's friends' parents work there — it's the heart of our local economy!</p>
+        </div>
+        <div class="card">
+            <div class="card-icon"><i class="fas fa-dove"></i></div>
+            <h3>🍃 Model Village Life</h3>
+            <p>Kortla Gudem is known as a <strong>modal villag</strong> because of clean streets, active temple, great school, and unity. We have beautiful farms, friendly people, and the amazing Hanuman Temple blessing everyone. Varshith loves his village and its traditions.</p>
+        </div>
+    </div>
+
+    <!-- more about Rain + Dancer + Sugar factory connection -->
+    <div class="card-grid">
+        <div class="card" style="background:#fff4e6;">
+            <i class="fas fa-umbrella" style="font-size: 2rem; color:#2c7da0;"></i>
+            <h3>💧 Rain & Dance Celebration 💧</h3>
+            <p>When monsoon rains arrive, Varshith performs special dance at the <strong>Hanuman Temple</strong> with other kids! Rain makes everything vibrant, and the sugarcane fields rejoice — soon the Sugar Factory gets busy. Rain = happiness, dance = celebration! 🌦️💃</p>
+        </div>
+        <div class="card" style="background:#f2e8cf;">
+            <i class="fas fa-chalkboard-user" style="font-size: 2rem;"></i>
+            <h3>🎯 Class Topper & Gamer Topper Secret</h3>
+            <p>Varshith balances studies & gaming perfectly! Daily routine: study hard → play Kho Kho/Cricket → game time (wins every tournament) → then practice dance. Discipline makes him <strong>both</strong> class topper and gamer topper! ✨🎮📖</p>
+        </div>
+    </div>
+
+    <!-- additional highlights: sports + temple festival dancer -->
+    <div class="section-title">
+        <i class="fas fa-users"></i>
+        <span>🎉 Village Pride: Hanuman Temple Fest & Dancer Varshith 🎉</span>
+    </div>
+    <div class="flex-2col">
+        <div class="card highlight-blue">
+            <h3>🐒 Hanuman Jayanti & Dance Star</h3>
+            <p>During Hanuman Jayanti, the whole Kortla Gudem gathers at the <strong>Hunaman Temple</strong>. Varshith performs a special <strong>devotional dance</strong> that makes everyone clap & cheer. The temple is the <strong>spiritual heart</strong> of our model village. Jai Bajrangbali! 🔱</p>
+            <i class="fas fa-dharmachakra" style="margin-top: 10px; display: inline-block;"></i>
+        </div>
+        <div class="card rain-effect">
+            <h3>🌾 Sugarcane + Rain = Sweet Village</h3>
+            <p>Thanks to the <strong>beautiful rainfull</strong>, our sugarcane fields become super lush! The sugar factory processes tonnes of sugarcane, making Kortla Gudem prosperous. Varshith loves seeing tractors full of sugarcane heading to the factory. Sweet life! 🍭🚜</p>
+        </div>
+    </div>
+
+    <!-- extra: gallery vibe - all facts concatenated -->
+    <div class="stats" style="background:#ffedd5;">
+        <div class="stat-item"><i class="fas fa-tree fa-2x"></i><br>🌳 Kortla Gudem<br>Model Village</div>
+        <div class="stat-item"><i class="fas fa-temple fa-2x"></i><br>🙏 Hanuman Temple</div>
+        <div class="stat-item"><i class="fas fa-cloud-sun-rain fa-2x"></i><br>🌈 Rainfull Beauty (Buftfull)</div>
+        <div class="stat-item"><i class="fas fa-candy-cane fa-2x"></i><br>🍬 Sugar Factory</div>
+    </div>
+
+    <!-- Fun facts about Varshith as topper + gamer + sports -->
+    <div class="card" style="background: #fff8ed; text-align: center;">
+        <i class="fas fa-star-of-life" style="font-size: 2rem; color:#ffb347;"></i>
+        <h3>✨ Varshith's Motto ✨</h3>
+        <p style="font-size: 1.2rem;"><strong>"Study hard, Play harder, Dance like no one's watching, and keep the village pride high!"</strong><br>
+        Class 6th Topper | Gamer Topper | Kho kho, Cricket, Volleyball, Kabaddi champion | Dancer at Hanuman Temple | Belongs to Kortla Gudem (Model Village with Sugar Factory & Rain magic)</p>
+        <div style="margin-top: 1rem;">🏆📖🎮🏏🤼‍♂️💃🌧️🍬🛕</div>
+    </div>
+
+    <!-- quotation to reflect all elements: rainfull, suger fatri, temple, dancer, topper -->
+    <div style="margin: 2rem 0; background: #fce4b2; border-radius: 40px; padding: 1.2rem; text-align: center; font-weight: 700;">
+        <i class="fas fa-quote-left"></i>  Kortla Gudem is not just a village — it's a dream: <strong>Hanuman Temple's blessings, rainfull beauty, Sugar Factory's sweetness, and me, Varshith — class topper, gamer topper, dancer & sports star!</strong>  <i class="fas fa-quote-right"></i>
+    </div>
+
+    <footer>
+        <p>🌟 Made with pride by Varshith (Class 6th Topper & Gamer) | Kortla Gudem 🌟</p>
+        <p><i class="fas fa-location-dot"></i> Kortla Gudem · Hanuman Temple · Sugar Factory · 🌧️ Rainfull Paradise</p>
+        <p>🏅 "Class Topper + Gamer Topper + Dancer + Kho Kho, Cricket, Volleyball, Kabaddi Athlete" 🏅</p>
+        <p style="margin-top: 0.6rem;"><i class="fas fa-smile-wink"></i> My village is model village, filled with joy, dance, and the sweetest sugarcane! Jai Hanuman! 🙌</p>
+    </footer>
+</div>
+<!-- end of website - fully responsive, covers all requirements: Varshith, class 6th, sports: kho kho/cricket/volleyball/kabaddi, class topper, gamer topper, kortla gudem, Hanuman temple, dancer, rainfull beauty, sugar factory -->
+</body>
+</html>
